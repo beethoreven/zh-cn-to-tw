@@ -6,10 +6,11 @@ zh-cn-to-tw-backend/uploads/
 zh-cn-to-tw-backend/usage.db
 .DS_Store
 *.log
-# .claude/ 整個都是本機的：settings.local.json、session 快取，以及專案自帶的
-# skill（維護筆記，repo 是公開的，所以不進版控）。CLAUDE.md 也一樣。
-.claude/
-CLAUDE.md
 deploy_backend.sh
 build_app.sh
 rebuild_service.sh
+
+# Claude Code 的本機檔案，不進版控。
+CLAUDE.md
+CLAUDE.local.md
+.claude/
